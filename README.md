@@ -92,8 +92,8 @@ RUNS=2 ./bench/bench.sh source-small.zim source-medium.zim
 
 `zimru` must be built with the writer feature (on by default: `cargo build
 --release`) so the index helper is compiled in, and `xapianbuilder`
-must be on `$PATH` / `$XAPIANBUILDER` — zimru only warns and skips the indexes
-without it, so `bench.sh` refuses to start if it cannot find one.
+must be on `$PATH` / `$XAPIANBUILDER` — without one on `$PATH`, zimru skips the
+indexes, so `bench.sh` refuses to start if it cannot find one.
 
 `bench/zim-manifest.cpp` is the libzim-backed content manifest used by
 zimru's `bench/content-verify.sh`:
