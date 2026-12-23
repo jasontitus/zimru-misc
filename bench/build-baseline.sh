@@ -100,8 +100,8 @@ verify_sha256() {
   fi
 }
 
-command -v meson >/dev/null || { echo "meson not found (pip install --user meson ninja)"; exit 1; }
-command -v ninja >/dev/null || { echo "ninja not found (pip install --user meson ninja)"; exit 1; }
+command -v meson >/dev/null || { echo "meson not found (pip install --user meson ninja)" >&2; exit 1; }
+command -v ninja >/dev/null || { echo "ninja not found (pip install --user meson ninja)" >&2; exit 1; }
 
 echo "== zstd 1.5.6 =="
 clone_pinned https://github.com/facebook/zstd.git v1.5.6 "$SRC/zstd" "$ZSTD_COMMIT"
@@ -112,8 +112,13 @@ echo "== xz / liblzma 5.4.6 (release tarball; pre-backdoor, ships ./configure) =
 # Verified and re-extracted on every run: an xz-5.4.6/ directory left by an
 # earlier run was never checked against this digest, and skipping it would
 # make the checksum a no-op in the same way a reused clone made the tag one.
-[ -f "$SRC/xz.tar.gz" ] || curl -fsSL -o "$SRC/xz.tar.gz" \
-  https://github.com/tukaani-project/xz/releases/download/v5.4.6/xz-5.4.6.tar.gz
+# Via .part, so a dropped connection cannot leave a short file under the real
+# name for the next run to reject.
+if [ ! -f "$SRC/xz.tar.gz" ]; then
+  curl -fsSL --retry 3 -o "$SRC/xz.tar.gz.part" \
+    https://github.com/tukaani-project/xz/releases/download/v5.4.6/xz-5.4.6.tar.gz
+  mv "$SRC/xz.tar.gz.part" "$SRC/xz.tar.gz"
+fi
 verify_sha256 "$SRC/xz.tar.gz" "$XZ_SHA256"
 rm -rf "$SRC/xz-5.4.6"
 tar -C "$SRC" -xzf "$SRC/xz.tar.gz"

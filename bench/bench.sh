@@ -39,7 +39,7 @@ case $(date +%N 2>/dev/null) in ''|*[!0-9]*) echo "needs GNU date (date +%N); th
 stat -c%s "$0" >/dev/null 2>&1 || { echo "needs GNU stat (stat -c); this harness is Linux-only" >&2; exit 1; }
 
 # No host-specific fallbacks: a wrong binary is worse than a clear error, and
-# without xapianbuilder zimru silently skips the indexes.
+# without xapianbuilder zimru only warns and skips the indexes.
 [ -x "$LIBZIM" ] || { echo "baseline harness not found: $LIBZIM (run build-baseline.sh, or set LIBZIM)" >&2; exit 1; }
 [ -n "$ZIMRU" ] && [ -x "$ZIMRU" ] || { echo "zimru zimrecreate not found; set ZIMRU" >&2; exit 1; }
 [ -n "$XAPIANBUILDER" ] && [ -x "$XAPIANBUILDER" ] || { echo "xapianbuilder not found; set XAPIANBUILDER" >&2; exit 1; }
@@ -55,7 +55,9 @@ LZ_LABEL="libzim${LIBZIM_VERSION:+ $LIBZIM_VERSION}"
 # build-baseline.sh installs to $PREFIX/lib; the multiarch dir covers prefixes
 # built by older revisions of it.
 MULTIARCH=$(uname -m)-linux-gnu
-export LD_LIBRARY_PATH=$PREFIX/lib:$PREFIX/lib/$MULTIARCH:${LD_LIBRARY_PATH:-}
+# No trailing colon when it was unset: an empty element means the current
+# directory, and a stray library there would be loaded into the tools.
+export LD_LIBRARY_PATH=$PREFIX/lib:$PREFIX/lib/$MULTIARCH${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}
 export XAPIANBUILDER
 mkdir -p "$OUT"
 FAILED=0
@@ -63,16 +65,20 @@ FAILED=0
 timeit() {  # timeit <label> <outfile> -- cmd...
   local label=$1 outfile=$2; shift 3
   local best=99999 t start end rc sz=
+  local log=$outfile.log
   for _ in $(seq 1 "${RUNS:-2}"); do
     # Removed and re-checked on EVERY run: a file left by run 1 would otherwise
     # vouch for a run 2 that exited 0 without writing anything, and that
     # no-op's time would win "best".
-    rm -f "$outfile"
+    rm -f "$outfile" "$log"
     rc=0
-    start=$(date +%s.%N); "$@" >/dev/null 2>&1 || rc=$?; end=$(date +%s.%N)
-    if [ "$rc" -ne 0 ]; then echo "$label: FAILED rc=$rc"; return 1; fi
+    start=$(date +%s.%N); "$@" >"$log" 2>&1 || rc=$?; end=$(date +%s.%N)
+    if [ "$rc" -ne 0 ]; then
+      echo "$label: FAILED rc=$rc (output in $log)"; tail -n 5 "$log" | sed 's/^/   | /'
+      return 1
+    fi
     sz=$(stat -c%s "$outfile" 2>/dev/null || true)
-    case $sz in ''|0) echo "$label: FAILED (exit 0 but no output at $outfile)"; return 1;; esac
+    case $sz in ''|0) echo "$label: FAILED (exit 0 but no output at $outfile; log in $log)"; return 1;; esac
     t=$(awk "BEGIN{print $end-$start}")
     if awk "BEGIN{exit !($t<$best)}"; then best=$t; fi
   done
@@ -89,8 +95,11 @@ bench() {
   local label=$1 outfile=$2 verify=$3; shift 3
   if timeit "$label" "$outfile" "$@"; then
     if [ "$verify" = 1 ]; then
-      idxcheck "$outfile" "$SRC_HAS_FT" || { echo "$label: FAILED (index missing from output)"; FAILED=1; }
+      idxcheck "$outfile" "$SRC_HAS_FT" || {
+        echo "$label: FAILED (index missing from output; log in $outfile.log)"; FAILED=1; return
+      }
     fi
+    rm -f "$outfile.log"
   else
     FAILED=1
   fi

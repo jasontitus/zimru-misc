@@ -17,6 +17,8 @@
 #
 # Usage:  BUILD=/path/to/scratch ./fetch-baseline.sh [libzim_version] [zimtools_version]
 # Output: $BUILD/libzim-<v>/{include,lib/<multiarch>}
+#         $BUILD/zim-tools-<v>/                 (zimrecreate, zimcheck, …)
+#         $BUILD/zimrecreate_libzim             (harness, if it compiles)
 #         (ARCH=linux-aarch64 etc. selects another published build)
 #
 # Known upstream problem, 2026-09-19: zim-tools_linux-aarch64-3.8.0.tar.gz does
@@ -25,8 +27,6 @@
 # refuses it, which is the point; there is deliberately no override. The
 # x86_64 artefacts and libzim_linux-aarch64-9.8.2 verify. On aarch64 use
 # build-baseline.sh until openzim republishes.
-#         $BUILD/zim-tools-<v>/                 (zimrecreate, zimcheck, …)
-#         $BUILD/zimrecreate_libzim             (harness, if it compiles)
 set -euo pipefail
 HERE=$(cd "$(dirname "$0")" && pwd)
 BUILD=${BUILD:?set BUILD to a writable scratch dir}
@@ -63,8 +63,8 @@ fetch() {
     fi
     mv "$dest.part" "$dest"
   fi
-  # A $dest from an earlier run is re-checked too: the sidecar may be for a
-  # different version than the one cached under this name.
+  # A $dest from an earlier run is re-checked too: it may have been damaged,
+  # or upstream may have republished the release.
   got=$(md5sum "$dest" | awk '{print $1}')
   if [ "$want" != "$got" ]; then
     rm -f "$dest"
@@ -76,15 +76,15 @@ fetch() {
 
 echo "== libzim $LIBZIM_V ($ARCH) =="
 fetch "https://download.openzim.org/release/libzim/libzim_${ARCH}-${LIBZIM_V}.tar.gz" \
-      "$BUILD/libzim.tar.gz"
+      "$BUILD/libzim_${ARCH}-${LIBZIM_V}.tar.gz"
 rm -rf "$BUILD/libzim-$LIBZIM_V"; mkdir -p "$BUILD/libzim-$LIBZIM_V"
-tar -xzf "$BUILD/libzim.tar.gz" -C "$BUILD/libzim-$LIBZIM_V" --strip-components=1
+tar -xzf "$BUILD/libzim_${ARCH}-${LIBZIM_V}.tar.gz" -C "$BUILD/libzim-$LIBZIM_V" --strip-components=1
 
 echo "== zim-tools $ZIMTOOLS_V ($ARCH) =="
 fetch "https://download.openzim.org/release/zim-tools/zim-tools_${ARCH}-${ZIMTOOLS_V}.tar.gz" \
-      "$BUILD/zim-tools.tar.gz"
+      "$BUILD/zim-tools_${ARCH}-${ZIMTOOLS_V}.tar.gz"
 rm -rf "$BUILD/zim-tools-$ZIMTOOLS_V"; mkdir -p "$BUILD/zim-tools-$ZIMTOOLS_V"
-tar -xzf "$BUILD/zim-tools.tar.gz" -C "$BUILD/zim-tools-$ZIMTOOLS_V" --strip-components=1
+tar -xzf "$BUILD/zim-tools_${ARCH}-${ZIMTOOLS_V}.tar.gz" -C "$BUILD/zim-tools-$ZIMTOOLS_V" --strip-components=1
 
 LZ="$BUILD/libzim-$LIBZIM_V"
 # The release tarballs use the Debian multiarch libdir for their own $ARCH.

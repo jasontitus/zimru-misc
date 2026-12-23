@@ -79,7 +79,8 @@ zimru preserves the source's raw media clusters.
 # 1. one-time: build the pinned libzim baseline (needs g++, meson, ninja,
 #    libxapian-dev, libicu-dev; builds zstd+lzma+libzim from source).
 #    Or ./bench/fetch-baseline.sh to download released binaries instead.
-BUILD=/storage/you/zimru-misc-build ./bench/build-baseline.sh
+export BUILD=/storage/you/zimru-misc-build
+./bench/build-baseline.sh
 
 # 2. run the benchmark (RUNS=1 for very large archives)
 PREFIX=$BUILD/prefix LIBZIM=$BUILD/zimrecreate_libzim \
@@ -89,10 +90,10 @@ PY=/path/to/python-with-libzim \
 RUNS=2 ./bench/bench.sh source-small.zim source-medium.zim
 ```
 
-`zimru` must be built with the writer feature (`cargo build --release
---features writer`) so the index helper is compiled in, and `xapianbuilder`
-must be on `$PATH` / `$XAPIANBUILDER` — zimru silently skips the indexes
-without it, so `bench.sh` refuses to start if it cannot find one.
+`zimru` must be built with the writer feature (on by default: `cargo build
+--release`) so the index helper is compiled in, and `xapianbuilder`
+must be on `$PATH` / `$XAPIANBUILDER` — without one on `$PATH`, zimru skips the
+indexes, so `bench.sh` refuses to start if it cannot find one.
 
 `bench/zim-manifest.cpp` is the libzim-backed content manifest used by
 zimru's `bench/content-verify.sh`:
@@ -111,7 +112,8 @@ TEST_ZIM=small.zim ./tests/run.sh   # also build both C++ tools against the
 ```
 
 The behaviour tests drive the real `bench.sh` with stub tools: a source path
-containing a quote is never executed as Python; a crashed run, a run that
+containing a quote is never executed as Python; a crashed run (whose own
+output is kept in a log and quoted), a run that
 writes nothing (on any repeat, not just the first), and a "+index" row whose
 output has no index are each a FAILED row and a nonzero exit; and
 `build-baseline.sh` refuses a reused checkout that is not the pinned tag and

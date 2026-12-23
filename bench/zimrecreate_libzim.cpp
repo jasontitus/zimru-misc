@@ -33,6 +33,7 @@
 // Mirrors zim-tools src/zimrecreate.cpp + the CopyItem/ItemProvider helpers
 // from src/tools.h, restricted to archives that use the new namespace scheme
 // (all streetzim ZIMs do).
+#include <exception>
 #include <iostream>
 #include <memory>
 #include <string>
@@ -76,7 +77,7 @@ class CopyItem : public zim::writer::Item {
     }
 };
 
-int main(int argc, char** argv) {
+static int recreate(int argc, char** argv) {
   if (argc < 3) {
     std::cerr << "usage: " << argv[0]
               << " ORIGIN OUT [nbWorkers=4] [clusterBytes=2097152] [ft=1]\n";
@@ -131,4 +132,15 @@ int main(int argc, char** argv) {
 
   creator.finishZimCreation();
   return 0;
+}
+
+int main(int argc, char** argv) {
+  // Report failures and exit 1. An escaping exception would abort instead,
+  // which bench.sh can only show as rc=134.
+  try {
+    return recreate(argc, argv);
+  } catch (const std::exception& e) {
+    std::cerr << argv[0] << ": " << e.what() << "\n";
+    return 1;
+  }
 }
