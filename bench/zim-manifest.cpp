@@ -17,7 +17,13 @@
 // two dozen entries, silently truncating the comparison.
 //
 // Reading through libzim's API instead touches no filesystem path, so every
-// entry is compared regardless of what it is called.
+// user entry is compared regardless of what it is called. In archives that
+// use the content namespace, libzim iterates only user entries, so metadata,
+// indexes and listings are not in the manifest. In older archives it iterates
+// every entry, metadata included.
+//
+// A truncated manifest compares equal to another one truncated at the same
+// place, so any output error is fatal rather than a short file with exit 0.
 //
 // Output: one line per entry, sorted by the caller.
 //   <path>\tR\t<target path>          for redirects
@@ -28,10 +34,11 @@
 #include <zim/entry.h>
 #include <zim/item.h>
 #include <zim/blob.h>
-#include <openssl/md5.h>
+#include <openssl/evp.h>
 
 #include <cstdio>
 #include <iostream>
+#include <stdexcept>
 #include <string>
 
 int main(int argc, char** argv) {
@@ -52,13 +59,17 @@ int main(int argc, char** argv) {
       }
       auto item = entry.getItem();
       auto blob = item.getData();
-      unsigned char digest[MD5_DIGEST_LENGTH];
-      MD5(reinterpret_cast<const unsigned char*>(blob.data()), blob.size(), digest);
-      char hex[2 * MD5_DIGEST_LENGTH + 1];
-      for (int i = 0; i < MD5_DIGEST_LENGTH; i++)
+      unsigned char digest[EVP_MAX_MD_SIZE];
+      unsigned int digest_len = 0;
+      if (EVP_Digest(blob.data(), blob.size(), digest, &digest_len, EVP_md5(), nullptr) != 1)
+        throw std::runtime_error("MD5 is unavailable in this OpenSSL");
+      char hex[2 * EVP_MAX_MD_SIZE + 1];
+      for (unsigned int i = 0; i < digest_len; i++)
         std::snprintf(hex + 2 * i, 3, "%02x", digest[i]);
       std::cout << path << "\tI\t" << blob.size() << "\t" << hex << "\n";
     }
+    if (!std::cout.flush())
+      throw std::runtime_error("cannot write the manifest");
   } catch (const std::exception& e) {
     std::cerr << "zim-manifest: " << e.what() << "\n";
     return 1;

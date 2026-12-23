@@ -7,3 +7,4 @@ zimrecreate_libzim
 *.zim
 /tmp/
 bench/zim-manifest
+.DS_Store

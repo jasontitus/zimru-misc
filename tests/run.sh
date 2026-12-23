@@ -161,7 +161,8 @@ class Archive:
         self.has_fulltext_index = self.has_title_index = not (miss and miss in path)
 PY
   printf '#!/bin/sh\nprintf data > "$2"\n'   > "$B/good";    chmod +x "$B/good"
-  printf '#!/bin/sh\nexit 7\n'                > "$B/crash";   chmod +x "$B/crash"
+  printf '#!/bin/sh\necho "why it broke" >&2\nexit 7\n' > "$B/crash"; chmod +x "$B/crash"
+  printf '#!/bin/sh\nprintf data > "$2"; printf %%s "$LD_LIBRARY_PATH" > "%s"\n' "$B/ldpath" > "$B/ldtool"; chmod +x "$B/ldtool"
   printf '#!/bin/sh\nexit 0\n'                > "$B/noop";    chmod +x "$B/noop"
   bench() {  # bench <libzim-stub> <zimru-stub> <xapianbuilder> <source>
     # shellcheck disable=SC2086  # EXTRA is a list of VAR=value words
@@ -182,7 +183,13 @@ PY
   if bench "$B/crash" "$B/good" "$B/good" "$B/plain.zim"; then bad "crashed tool makes bench.sh exit nonzero"
   else ok "crashed tool makes bench.sh exit nonzero"; fi
   check "crash is reported with its exit code" grep -q 'FAILED rc=7' "$B/log"
+  check "…and with what the tool itself said" grep -q '^   | why it broke$' "$B/log"
   check "other rows still ran after the crash" grep -q '^zimru no-index .* MB$' "$B/log"
+
+  # An empty LD_LIBRARY_PATH element makes the loader search the current directory.
+  if ( unset LD_LIBRARY_PATH; bench "$B/ldtool" "$B/good" "$B/good" "$B/plain.zim" ) && [ -s "$B/ldpath" ]; then
+    case ":$(cat "$B/ldpath"):" in *::*) bad "no empty LD_LIBRARY_PATH element";; *) ok "no empty LD_LIBRARY_PATH element";; esac
+  else bad "no empty LD_LIBRARY_PATH element (stub did not run)"; fi
 
   if bench "$B/good" "$B/noop" "$B/good" "$B/plain.zim"; then bad "exit 0 with no output is a failure, not a timing"
   else ok "exit 0 with no output is a failure, not a timing"; fi
@@ -203,7 +210,9 @@ SH
   if EXTRA="FAKE_NOINDEX=.zr.idx" bench "$B/good" "$B/good" "$B/good" "$B/plain.zim"; then bad "+index row without an index makes bench.sh exit nonzero"
   else ok "+index row without an index makes bench.sh exit nonzero"; fi
   check "…and says which row" grep -q '^zimru+xapianbuilder +index: FAILED (index missing' "$B/log"
-  check "…while the libzim +index row passed" sh -c "! grep -q '^libzim.*+index: FAILED' '$B/log'"
+  check "…and keeps that tool's log" test -e "$B/out/plain.zr.idx.zim.log"
+  check "…while the libzim +index row passed, leaving no log" test ! -e "$B/out/plain.lz.idx.zim.log"
+  check "…and is not reported as failed" sh -c "! grep -q '^libzim.*+index: FAILED' '$B/log'"
 
   # Version label read from a real libzim.pc when LIBZIM_VERSION is not given.
   mkdir -p "$B/prefix/lib/pkgconfig"; printf 'Name: libzim\nVersion: 7.7.7\n' > "$B/prefix/lib/pkgconfig/libzim.pc"
@@ -246,6 +255,12 @@ else
   user() { grep -vE '^(fulltext/xapian|title/xapian|listing/|Counter	)' "$1" || true; }
   user "$C/src.manifest" > "$C/src.user"; user "$C/out.manifest" > "$C/out.user"
   check "recreated content is byte-identical to the source" diff "$C/src.user" "$C/out.user"
+  if [ -e /dev/full ]; then
+    if "$C/manifest" "$TEST_ZIM" >/dev/full 2>/dev/null; then bad "zim-manifest fails when its output cannot be written"
+    else ok "zim-manifest fails when its output cannot be written"; fi
+  fi
+  rc=0; "$C/recreate" "$T/nope.zim" "$C/no.zim" >"$C/err" 2>&1 || rc=$?
+  check "recreate reports a missing source and exits 1" test "$rc" = 1 -a -s "$C/err"
   if "$C/manifest" "$T/nope.zim" >/dev/null 2>&1; then bad "zim-manifest fails on a missing archive"
   else ok "zim-manifest fails on a missing archive"; fi
 fi
