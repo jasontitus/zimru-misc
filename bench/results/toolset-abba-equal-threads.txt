@@ -1,0 +1,47 @@
+ARCHIVE                            CASE                            ZIMRU   UPSTREAM   SPEEDUP EXIT zr/up
+------------------------------------------------------------------------------------------------------------
+wikipedia_ba_all_maxi_2026-07      zimcheck -C --threads=1        2.323s     2.318s     1.00x       0/0
+wikipedia_ba_all_maxi_2026-07      zimcheck -I --threads=1        6.509s     2.906s     0.45x       0/0
+wikipedia_ba_all_maxi_2026-07      zimcheck -R --threads=1       10.863s    19.435s     1.79x       0/0
+wikipedia_ba_all_maxi_2026-07      zimcheck -U --threads=1       14.882s    55.625s     3.74x       1/1
+wikipedia_ba_all_maxi_2026-07      zimcheck -A --threads=1       27.486s    70.317s     2.56x       1/1
+wikipedia_ba_all_maxi_2026-07      zimcheck -C --threads=4        2.327s     2.349s     1.01x       0/0
+wikipedia_ba_all_maxi_2026-07      zimcheck -I --threads=4        3.756s     2.951s     0.79x       0/0
+wikipedia_ba_all_maxi_2026-07      zimcheck -R --threads=4        3.021s    16.755s     5.55x       0/0
+wikipedia_ba_all_maxi_2026-07      zimcheck -U --threads=4        4.094s    25.255s     6.17x       1/1
+wikipedia_ba_all_maxi_2026-07      zimcheck -A --threads=4        9.303s    35.756s     3.84x       1/1
+wikipedia_ba_all_maxi_2026-07      zimdump info                   0.005s     0.019s     3.80x       0/0
+wikipedia_ba_all_maxi_2026-07      zimdump list                   0.223s     0.206s     0.92x       0/0
+wikipedia_ba_all_maxi_2026-07      zimdump list --details         1.123s    11.466s    10.21x       0/0
+wikipedia_ba_all_maxi_2026-07      zimdump dump                   4.249s     9.135s     2.15x       0/0
+wikipedia_ba_all_maxi_2026-07      zimbench -n 1000               8.015s     0.021s     0.00x       0/0
+wikipedia_ko_top_mini_2026-07      zimcheck -C --threads=1        0.326s     0.335s     1.03x       0/0
+wikipedia_ko_top_mini_2026-07      zimcheck -I --threads=1        1.751s     1.085s     0.62x       0/0
+wikipedia_ko_top_mini_2026-07      zimcheck -R --threads=1        2.603s     4.938s     1.90x       0/0
+wikipedia_ko_top_mini_2026-07      zimcheck -U --threads=1        4.422s    15.336s     3.47x       1/1
+wikipedia_ko_top_mini_2026-07      zimcheck -A --threads=1        7.691s    18.219s     2.37x       1/1
+wikipedia_ko_top_mini_2026-07      zimcheck -C --threads=4        0.328s     0.337s     1.03x       0/0
+wikipedia_ko_top_mini_2026-07      zimcheck -I --threads=4        0.969s     1.082s     1.12x       0/0
+wikipedia_ko_top_mini_2026-07      zimcheck -R --threads=4        0.713s     3.873s     5.43x       0/0
+wikipedia_ko_top_mini_2026-07      zimcheck -U --threads=4        1.231s     6.786s     5.51x       1/1
+wikipedia_ko_top_mini_2026-07      zimcheck -A --threads=4        2.764s     8.218s     2.97x       1/1
+wikipedia_ko_top_mini_2026-07      zimdump info                   0.005s     0.018s     3.60x       0/0
+wikipedia_ko_top_mini_2026-07      zimdump list                   0.276s     0.264s     0.96x       0/0
+wikipedia_ko_top_mini_2026-07      zimdump list --details         1.234s     8.793s     7.13x       0/0
+wikipedia_ko_top_mini_2026-07      zimdump dump                    ABORT      ABORT         -     2/255
+wikipedia_ko_top_mini_2026-07      zimbench -n 1000               5.032s     0.022s     0.00x       0/0
+wikipedia_zh_chemistry_maxi_2026-09 zimcheck -C --threads=1        0.238s     0.248s     1.04x       0/0
+wikipedia_zh_chemistry_maxi_2026-09 zimcheck -I --threads=1        0.755s     0.327s     0.43x       0/0
+wikipedia_zh_chemistry_maxi_2026-09 zimcheck -R --threads=1        1.130s     2.040s     1.81x       0/0
+wikipedia_zh_chemistry_maxi_2026-09 zimcheck -U --threads=1        1.309s     2.053s     1.57x       1/1
+wikipedia_zh_chemistry_maxi_2026-09 zimcheck -A --threads=1        2.593s     3.867s     1.49x       1/1
+wikipedia_zh_chemistry_maxi_2026-09 zimcheck -C --threads=4        0.239s     0.249s     1.04x       0/0
+wikipedia_zh_chemistry_maxi_2026-09 zimcheck -I --threads=4        0.452s     0.329s     0.73x       0/0
+wikipedia_zh_chemistry_maxi_2026-09 zimcheck -R --threads=4        0.320s     1.835s     5.73x       0/0
+wikipedia_zh_chemistry_maxi_2026-09 zimcheck -U --threads=4        0.366s     1.416s     3.87x       1/1
+wikipedia_zh_chemistry_maxi_2026-09 zimcheck -A --threads=4        1.020s     2.495s     2.45x       1/1
+wikipedia_zh_chemistry_maxi_2026-09 zimdump info                   0.005s     0.018s     3.60x       0/0
+wikipedia_zh_chemistry_maxi_2026-09 zimdump list                   0.035s     0.046s     1.31x       0/0
+wikipedia_zh_chemistry_maxi_2026-09 zimdump list --details         0.138s     0.624s     4.52x       0/0
+wikipedia_zh_chemistry_maxi_2026-09 zimdump dump                    ABORT      ABORT         -     0/255
+wikipedia_zh_chemistry_maxi_2026-09 zimbench -n 1000               1.147s     0.024s     0.02x       0/0

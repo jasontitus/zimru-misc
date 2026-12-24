@@ -104,40 +104,64 @@ named `%` and `$`, and upstream zimdump aborts on them after 24 of
 | `creation-abba-phase1-runtimes.log` | every individual run time behind those rows |
 | `creation-a-first-superseded.txt` | the biased A-first run, kept for comparison |
 | `parity-*.log` | `zimru/bench/parity.sh` output, one per archive |
-| `toolset-abba.txt` | ABBA read-side comparison, tool by tool, 3 archives |
+| `toolset-abba-equal-threads.txt` | ABBA read-side comparison, tool by tool, 3 archives |
+| `toolset-abba-equal-threads-runtimes.log` | every individual run time behind those rows |
+| `toolset-abba.txt` | superseded: the August run, at each tool's default threads |
 | `toolset-abba-runtimes.log` | every individual run time behind those rows |
 
 ## Read side, tool by tool
 
-`zimru/bench/toolset-bench.sh`, same ABBA scheme. Two runs are recorded
-here: `toolset-abba.txt` before the `zimcheck -I` parallelization, and
-`toolset-abba-post-I-fix.txt` after it.
+`zimru/bench/toolset-bench.sh`, same ABBA scheme, run again on 2026-12-24
+with zimru `7a9e998`: 4 CPUs, 4 runs per tool, best of each, archive in page
+cache. The table is `toolset-abba-equal-threads.txt`.
 
-On the 1.1 GB Bashkir archive, post-fix: `zimcheck -R` 8.66×,
-`zimcheck -A` 6.97×, `zimdump info` 3.60×, `zimdump list` 1.99×,
-`zimcheck -C` 1.18×, `zimcheck -I` 1.16×.
+**The `zimcheck` figures published here before were wrong as a comparison of
+the tools** (8.66× for `-R`, 6.97× for `-A`, 1.16× for `-I`). Each tool ran at
+its default number of threads: one for upstream, every CPU for zimru. Both now
+get the same number. On the 1.1 GB Bashkir archive:
 
-**`zimcheck -I` was the one workload upstream won** (0.74×), because `-A`'s
-content scan had been rayon-parallel by cluster for some time while `-I`
-still decoded every cluster in a sequential loop — 1.8 s of a 3.8 s run.
-Parallelizing it took `-I` to 1.16× and carried `-A` from 5.98× to 6.97×,
-since `-A` runs the integrity check too.
+| case | 1 thread each | 4 threads each |
+|---|---|---|
+| `zimcheck -C` | 1.00× | 1.01× |
+| `zimcheck -I` | **0.45×** | **0.79×** |
+| `zimcheck -R` | 1.79× | 5.55× |
+| `zimcheck -U` | 3.74× | 6.17× |
+| `zimcheck -A` | 2.56× | 3.84× |
 
-Two workloads are excluded from the quoted figures:
+Over all three archives, `-A` is 1.49× to 2.56× on one thread and 2.45× to
+3.84× on four.
 
-- **`zimdump dump` is not reliably measurable here.** Extracting 175 k
-  files is dominated by the container's filesystem, not by either tool:
-  within one ABBA pair, zimru's two runs were 7.698 s and 19.832 s and
-  upstream's 30.022 s and 13.964 s. That 2.58× spread is wider than any
-  difference between the implementations. Everything still quoted holds
-  within 1.15× run-to-run.
-- **`zimbench` — not comparable.** Upstream exits 0 after collecting URL
-  lists without running either read phase. Scoring it would credit
-  upstream with ~190× for doing none of the work, and the exit status does
-  not give it away.
+**Upstream wins `zimcheck -I`**, except on the Korean archive with four threads
+(1.12×). zimru's `-I` also takes longer than in the August run, 3.8 s against
+2.5 s with four threads, while upstream's time is the same.
 
-Separately, **`zimdump dump` fails outright on Korean** (upstream exit 255,
-`Error creating symlink from …/%/%`) where zimru completes the export.
+`zimdump` has no option for threads. Listing uses one in both tools:
+
+| case | Bashkir | Korean | Chinese chemistry |
+|---|---|---|---|
+| `zimdump info` | 3.80× | 3.60× | 3.60× |
+| `zimdump list` | 0.92× | 0.96× | 1.31× |
+| `zimdump list --details` | 10.21× | 7.13× | 4.52× |
+
+`info` takes 5 ms against 18 ms, which is mostly the start of the program.
+
+Not to be quoted as a comparison:
+
+- **`zimdump dump`**: 2.15× on Bashkir, but zimru uses every CPU and upstream
+  one, and the file system has a large part in it: runs of one tool differed by
+  up to 2.58× in August and 1.28× now.
+- **`zimbench`**: upstream exits 0 after collecting URL lists without running
+  either read phase, so its time covers none of the work.
+
+`zimdump dump --redirect` fails in upstream on the Korean and the Chinese
+archive (exit 255). zimru `7a9e998` failed on the Korean one too: it refused
+the export because entries such as `0` and `/0` need the same file name. The
+row reads ABORT for both.
+
+The Chinese archive is the 2026-09 edition; the 2026-06 one used in August is
+no longer published. The August runs are kept for reference: `toolset-abba.txt`
+before `zimcheck -I` ran in parallel, `toolset-abba-post-I-fix.txt` after it.
+Their `zimcheck` rows are at the default threads.
 
 ## Parity
 
