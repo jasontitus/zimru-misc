@@ -106,6 +106,7 @@ named `%` and `$`, and upstream zimdump aborts on them after 24 of
 | `parity-*.log` | `zimru/bench/parity.sh` output, one per archive |
 | `toolset-abba-equal-threads.txt` | ABBA read-side comparison, tool by tool, 3 archives |
 | `toolset-abba-equal-threads-runtimes.log` | every individual run time behind those rows |
+| `zimcheck-integrity-abba.txt` | `zimcheck -I` before and after two speedups in zimru |
 | `toolset-abba.txt` | superseded: the August run, at each tool's default threads |
 | `toolset-abba-runtimes.log` | every individual run time behind those rows |
 
@@ -131,9 +132,21 @@ get the same number. On the 1.1 GB Bashkir archive:
 Over all three archives, `-A` is 1.49× to 2.56× on one thread and 2.45× to
 3.84× on four.
 
-**Upstream wins `zimcheck -I`**, except on the Korean archive with four threads
-(1.12×). zimru's `-I` also takes longer than in the August run, 3.8 s against
-2.5 s with four threads, while upstream's time is the same.
+**Upstream wins `zimcheck -I` in that run**, except on the Korean archive with
+four threads (1.12×). It does less: it does not decode the clusters, and passes
+an archive with a damaged cluster if its checksum was computed after the
+damage. zimru has since been changed to compute the MD5 while it decodes them
+(`7b9c1d2`), then to decode Zstandard and compute the MD5 faster (`577a95a`).
+Speedup over upstream, medians of 4 runs (`zimcheck-integrity-abba.txt`):
+
+| `zimcheck -I` | Bashkir | Korean | Chinese chemistry |
+|---|---|---|---|
+| 1 thread each, before | 0.44× | 0.64× | 0.46× |
+| 1 thread each, now | 0.57× | 0.87× | 0.61× |
+| 2 threads each, before | 0.56× | 0.90× | 0.57× |
+| 2 threads each, now | 0.94× | 1.32× | 0.82× |
+| 4 threads each, before | 0.74× | 1.11× | 0.75× |
+| 4 threads each, now | 1.52× | 2.11× | 1.57× |
 
 `zimdump` has no option for threads. Listing uses one in both tools:
 
