@@ -1,0 +1,360 @@
+wikipedia_ba_all_maxi_2026-07|zimcheck -C --threads=1|zimru|2.432|rc=0
+wikipedia_ba_all_maxi_2026-07|zimcheck -C --threads=1|upstream|2.478|rc=0
+wikipedia_ba_all_maxi_2026-07|zimcheck -C --threads=1|upstream|2.481|rc=0
+wikipedia_ba_all_maxi_2026-07|zimcheck -C --threads=1|zimru|2.345|rc=0
+wikipedia_ba_all_maxi_2026-07|zimcheck -C --threads=1|zimru|2.323|rc=0
+wikipedia_ba_all_maxi_2026-07|zimcheck -C --threads=1|upstream|2.318|rc=0
+wikipedia_ba_all_maxi_2026-07|zimcheck -C --threads=1|upstream|2.368|rc=0
+wikipedia_ba_all_maxi_2026-07|zimcheck -C --threads=1|zimru|2.375|rc=0
+wikipedia_ba_all_maxi_2026-07|zimcheck -I --threads=1|zimru|6.730|rc=0
+wikipedia_ba_all_maxi_2026-07|zimcheck -I --threads=1|upstream|3.122|rc=0
+wikipedia_ba_all_maxi_2026-07|zimcheck -I --threads=1|upstream|2.972|rc=0
+wikipedia_ba_all_maxi_2026-07|zimcheck -I --threads=1|zimru|7.484|rc=0
+wikipedia_ba_all_maxi_2026-07|zimcheck -I --threads=1|zimru|7.051|rc=0
+wikipedia_ba_all_maxi_2026-07|zimcheck -I --threads=1|upstream|2.906|rc=0
+wikipedia_ba_all_maxi_2026-07|zimcheck -I --threads=1|upstream|3.206|rc=0
+wikipedia_ba_all_maxi_2026-07|zimcheck -I --threads=1|zimru|6.509|rc=0
+wikipedia_ba_all_maxi_2026-07|zimcheck -R --threads=1|zimru|10.863|rc=0
+wikipedia_ba_all_maxi_2026-07|zimcheck -R --threads=1|upstream|19.435|rc=0
+wikipedia_ba_all_maxi_2026-07|zimcheck -R --threads=1|upstream|20.336|rc=0
+wikipedia_ba_all_maxi_2026-07|zimcheck -R --threads=1|zimru|13.554|rc=0
+wikipedia_ba_all_maxi_2026-07|zimcheck -R --threads=1|zimru|13.187|rc=0
+wikipedia_ba_all_maxi_2026-07|zimcheck -R --threads=1|upstream|21.451|rc=0
+wikipedia_ba_all_maxi_2026-07|zimcheck -R --threads=1|upstream|22.610|rc=0
+wikipedia_ba_all_maxi_2026-07|zimcheck -R --threads=1|zimru|12.005|rc=0
+wikipedia_ba_all_maxi_2026-07|zimcheck -U --threads=1|zimru|14.882|rc=1
+wikipedia_ba_all_maxi_2026-07|zimcheck -U --threads=1|upstream|57.204|rc=1
+wikipedia_ba_all_maxi_2026-07|zimcheck -U --threads=1|upstream|61.352|rc=1
+wikipedia_ba_all_maxi_2026-07|zimcheck -U --threads=1|zimru|15.050|rc=1
+wikipedia_ba_all_maxi_2026-07|zimcheck -U --threads=1|zimru|16.189|rc=1
+wikipedia_ba_all_maxi_2026-07|zimcheck -U --threads=1|upstream|55.648|rc=1
+wikipedia_ba_all_maxi_2026-07|zimcheck -U --threads=1|upstream|55.625|rc=1
+wikipedia_ba_all_maxi_2026-07|zimcheck -U --threads=1|zimru|14.915|rc=1
+wikipedia_ba_all_maxi_2026-07|zimcheck -A --threads=1|zimru|29.235|rc=1
+wikipedia_ba_all_maxi_2026-07|zimcheck -A --threads=1|upstream|70.472|rc=1
+wikipedia_ba_all_maxi_2026-07|zimcheck -A --threads=1|upstream|70.317|rc=1
+wikipedia_ba_all_maxi_2026-07|zimcheck -A --threads=1|zimru|27.486|rc=1
+wikipedia_ba_all_maxi_2026-07|zimcheck -A --threads=1|zimru|27.898|rc=1
+wikipedia_ba_all_maxi_2026-07|zimcheck -A --threads=1|upstream|70.977|rc=1
+wikipedia_ba_all_maxi_2026-07|zimcheck -A --threads=1|upstream|72.162|rc=1
+wikipedia_ba_all_maxi_2026-07|zimcheck -A --threads=1|zimru|28.231|rc=1
+wikipedia_ba_all_maxi_2026-07|zimcheck -C --threads=4|zimru|2.327|rc=0
+wikipedia_ba_all_maxi_2026-07|zimcheck -C --threads=4|upstream|2.396|rc=0
+wikipedia_ba_all_maxi_2026-07|zimcheck -C --threads=4|upstream|2.382|rc=0
+wikipedia_ba_all_maxi_2026-07|zimcheck -C --threads=4|zimru|2.367|rc=0
+wikipedia_ba_all_maxi_2026-07|zimcheck -C --threads=4|zimru|2.356|rc=0
+wikipedia_ba_all_maxi_2026-07|zimcheck -C --threads=4|upstream|2.349|rc=0
+wikipedia_ba_all_maxi_2026-07|zimcheck -C --threads=4|upstream|2.358|rc=0
+wikipedia_ba_all_maxi_2026-07|zimcheck -C --threads=4|zimru|2.375|rc=0
+wikipedia_ba_all_maxi_2026-07|zimcheck -I --threads=4|zimru|3.756|rc=0
+wikipedia_ba_all_maxi_2026-07|zimcheck -I --threads=4|upstream|2.993|rc=0
+wikipedia_ba_all_maxi_2026-07|zimcheck -I --threads=4|upstream|3.090|rc=0
+wikipedia_ba_all_maxi_2026-07|zimcheck -I --threads=4|zimru|4.020|rc=0
+wikipedia_ba_all_maxi_2026-07|zimcheck -I --threads=4|zimru|3.797|rc=0
+wikipedia_ba_all_maxi_2026-07|zimcheck -I --threads=4|upstream|2.951|rc=0
+wikipedia_ba_all_maxi_2026-07|zimcheck -I --threads=4|upstream|2.954|rc=0
+wikipedia_ba_all_maxi_2026-07|zimcheck -I --threads=4|zimru|3.792|rc=0
+wikipedia_ba_all_maxi_2026-07|zimcheck -R --threads=4|zimru|3.055|rc=0
+wikipedia_ba_all_maxi_2026-07|zimcheck -R --threads=4|upstream|17.816|rc=0
+wikipedia_ba_all_maxi_2026-07|zimcheck -R --threads=4|upstream|17.389|rc=0
+wikipedia_ba_all_maxi_2026-07|zimcheck -R --threads=4|zimru|3.024|rc=0
+wikipedia_ba_all_maxi_2026-07|zimcheck -R --threads=4|zimru|3.021|rc=0
+wikipedia_ba_all_maxi_2026-07|zimcheck -R --threads=4|upstream|16.755|rc=0
+wikipedia_ba_all_maxi_2026-07|zimcheck -R --threads=4|upstream|17.534|rc=0
+wikipedia_ba_all_maxi_2026-07|zimcheck -R --threads=4|zimru|3.519|rc=0
+wikipedia_ba_all_maxi_2026-07|zimcheck -U --threads=4|zimru|4.094|rc=1
+wikipedia_ba_all_maxi_2026-07|zimcheck -U --threads=4|upstream|25.369|rc=1
+wikipedia_ba_all_maxi_2026-07|zimcheck -U --threads=4|upstream|25.706|rc=1
+wikipedia_ba_all_maxi_2026-07|zimcheck -U --threads=4|zimru|4.127|rc=1
+wikipedia_ba_all_maxi_2026-07|zimcheck -U --threads=4|zimru|4.253|rc=1
+wikipedia_ba_all_maxi_2026-07|zimcheck -U --threads=4|upstream|25.255|rc=1
+wikipedia_ba_all_maxi_2026-07|zimcheck -U --threads=4|upstream|25.503|rc=1
+wikipedia_ba_all_maxi_2026-07|zimcheck -U --threads=4|zimru|6.039|rc=1
+wikipedia_ba_all_maxi_2026-07|zimcheck -A --threads=4|zimru|11.181|rc=1
+wikipedia_ba_all_maxi_2026-07|zimcheck -A --threads=4|upstream|35.974|rc=1
+wikipedia_ba_all_maxi_2026-07|zimcheck -A --threads=4|upstream|38.902|rc=1
+wikipedia_ba_all_maxi_2026-07|zimcheck -A --threads=4|zimru|11.733|rc=1
+wikipedia_ba_all_maxi_2026-07|zimcheck -A --threads=4|zimru|10.708|rc=1
+wikipedia_ba_all_maxi_2026-07|zimcheck -A --threads=4|upstream|37.816|rc=1
+wikipedia_ba_all_maxi_2026-07|zimcheck -A --threads=4|upstream|35.756|rc=1
+wikipedia_ba_all_maxi_2026-07|zimcheck -A --threads=4|zimru|9.303|rc=1
+wikipedia_ba_all_maxi_2026-07|zimdump info|zimru|0.007|rc=0
+wikipedia_ba_all_maxi_2026-07|zimdump info|upstream|0.045|rc=0
+wikipedia_ba_all_maxi_2026-07|zimdump info|upstream|0.019|rc=0
+wikipedia_ba_all_maxi_2026-07|zimdump info|zimru|0.005|rc=0
+wikipedia_ba_all_maxi_2026-07|zimdump info|zimru|0.005|rc=0
+wikipedia_ba_all_maxi_2026-07|zimdump info|upstream|0.019|rc=0
+wikipedia_ba_all_maxi_2026-07|zimdump info|upstream|0.019|rc=0
+wikipedia_ba_all_maxi_2026-07|zimdump info|zimru|0.006|rc=0
+wikipedia_ba_all_maxi_2026-07|zimdump list|zimru|0.230|rc=0
+wikipedia_ba_all_maxi_2026-07|zimdump list|upstream|0.229|rc=0
+wikipedia_ba_all_maxi_2026-07|zimdump list|upstream|0.215|rc=0
+wikipedia_ba_all_maxi_2026-07|zimdump list|zimru|0.223|rc=0
+wikipedia_ba_all_maxi_2026-07|zimdump list|zimru|0.225|rc=0
+wikipedia_ba_all_maxi_2026-07|zimdump list|upstream|0.207|rc=0
+wikipedia_ba_all_maxi_2026-07|zimdump list|upstream|0.206|rc=0
+wikipedia_ba_all_maxi_2026-07|zimdump list|zimru|0.336|rc=0
+wikipedia_ba_all_maxi_2026-07|zimdump list --details|zimru|1.123|rc=0
+wikipedia_ba_all_maxi_2026-07|zimdump list --details|upstream|11.487|rc=0
+wikipedia_ba_all_maxi_2026-07|zimdump list --details|upstream|11.620|rc=0
+wikipedia_ba_all_maxi_2026-07|zimdump list --details|zimru|1.218|rc=0
+wikipedia_ba_all_maxi_2026-07|zimdump list --details|zimru|1.240|rc=0
+wikipedia_ba_all_maxi_2026-07|zimdump list --details|upstream|12.135|rc=0
+wikipedia_ba_all_maxi_2026-07|zimdump list --details|upstream|11.466|rc=0
+wikipedia_ba_all_maxi_2026-07|zimdump list --details|zimru|1.133|rc=0
+wikipedia_ba_all_maxi_2026-07|zimdump dump|zimru|5.455|rc=0
+wikipedia_ba_all_maxi_2026-07|zimdump dump|upstream|9.304|rc=0
+wikipedia_ba_all_maxi_2026-07|zimdump dump|upstream|9.135|rc=0
+wikipedia_ba_all_maxi_2026-07|zimdump dump|zimru|4.249|rc=0
+wikipedia_ba_all_maxi_2026-07|zimdump dump|zimru|4.536|rc=0
+wikipedia_ba_all_maxi_2026-07|zimdump dump|upstream|10.211|rc=0
+wikipedia_ba_all_maxi_2026-07|zimdump dump|upstream|9.996|rc=0
+wikipedia_ba_all_maxi_2026-07|zimdump dump|zimru|5.121|rc=0
+wikipedia_ba_all_maxi_2026-07|zimbench -n 1000|zimru|8.211|rc=0
+wikipedia_ba_all_maxi_2026-07|zimbench -n 1000|upstream|0.060|rc=0
+wikipedia_ba_all_maxi_2026-07|zimbench -n 1000|upstream|0.022|rc=0
+wikipedia_ba_all_maxi_2026-07|zimbench -n 1000|zimru|8.015|rc=0
+wikipedia_ba_all_maxi_2026-07|zimbench -n 1000|zimru|8.074|rc=0
+wikipedia_ba_all_maxi_2026-07|zimbench -n 1000|upstream|0.021|rc=0
+wikipedia_ba_all_maxi_2026-07|zimbench -n 1000|upstream|0.022|rc=0
+wikipedia_ba_all_maxi_2026-07|zimbench -n 1000|zimru|8.663|rc=0
+wikipedia_ko_top_mini_2026-07|zimcheck -C --threads=1|zimru|0.330|rc=0
+wikipedia_ko_top_mini_2026-07|zimcheck -C --threads=1|upstream|0.341|rc=0
+wikipedia_ko_top_mini_2026-07|zimcheck -C --threads=1|upstream|0.335|rc=0
+wikipedia_ko_top_mini_2026-07|zimcheck -C --threads=1|zimru|0.326|rc=0
+wikipedia_ko_top_mini_2026-07|zimcheck -C --threads=1|zimru|0.329|rc=0
+wikipedia_ko_top_mini_2026-07|zimcheck -C --threads=1|upstream|0.344|rc=0
+wikipedia_ko_top_mini_2026-07|zimcheck -C --threads=1|upstream|0.336|rc=0
+wikipedia_ko_top_mini_2026-07|zimcheck -C --threads=1|zimru|0.326|rc=0
+wikipedia_ko_top_mini_2026-07|zimcheck -I --threads=1|zimru|1.751|rc=0
+wikipedia_ko_top_mini_2026-07|zimcheck -I --threads=1|upstream|1.085|rc=0
+wikipedia_ko_top_mini_2026-07|zimcheck -I --threads=1|upstream|1.091|rc=0
+wikipedia_ko_top_mini_2026-07|zimcheck -I --threads=1|zimru|1.902|rc=0
+wikipedia_ko_top_mini_2026-07|zimcheck -I --threads=1|zimru|1.916|rc=0
+wikipedia_ko_top_mini_2026-07|zimcheck -I --threads=1|upstream|1.089|rc=0
+wikipedia_ko_top_mini_2026-07|zimcheck -I --threads=1|upstream|1.271|rc=0
+wikipedia_ko_top_mini_2026-07|zimcheck -I --threads=1|zimru|1.761|rc=0
+wikipedia_ko_top_mini_2026-07|zimcheck -R --threads=1|zimru|2.603|rc=0
+wikipedia_ko_top_mini_2026-07|zimcheck -R --threads=1|upstream|4.938|rc=0
+wikipedia_ko_top_mini_2026-07|zimcheck -R --threads=1|upstream|5.071|rc=0
+wikipedia_ko_top_mini_2026-07|zimcheck -R --threads=1|zimru|2.662|rc=0
+wikipedia_ko_top_mini_2026-07|zimcheck -R --threads=1|zimru|2.692|rc=0
+wikipedia_ko_top_mini_2026-07|zimcheck -R --threads=1|upstream|5.225|rc=0
+wikipedia_ko_top_mini_2026-07|zimcheck -R --threads=1|upstream|5.095|rc=0
+wikipedia_ko_top_mini_2026-07|zimcheck -R --threads=1|zimru|2.704|rc=0
+wikipedia_ko_top_mini_2026-07|zimcheck -U --threads=1|zimru|5.123|rc=1
+wikipedia_ko_top_mini_2026-07|zimcheck -U --threads=1|upstream|15.336|rc=1
+wikipedia_ko_top_mini_2026-07|zimcheck -U --threads=1|upstream|15.546|rc=1
+wikipedia_ko_top_mini_2026-07|zimcheck -U --threads=1|zimru|4.422|rc=1
+wikipedia_ko_top_mini_2026-07|zimcheck -U --threads=1|zimru|4.797|rc=1
+wikipedia_ko_top_mini_2026-07|zimcheck -U --threads=1|upstream|16.095|rc=1
+wikipedia_ko_top_mini_2026-07|zimcheck -U --threads=1|upstream|16.369|rc=1
+wikipedia_ko_top_mini_2026-07|zimcheck -U --threads=1|zimru|5.651|rc=1
+wikipedia_ko_top_mini_2026-07|zimcheck -A --threads=1|zimru|8.019|rc=1
+wikipedia_ko_top_mini_2026-07|zimcheck -A --threads=1|upstream|21.110|rc=1
+wikipedia_ko_top_mini_2026-07|zimcheck -A --threads=1|upstream|18.219|rc=1
+wikipedia_ko_top_mini_2026-07|zimcheck -A --threads=1|zimru|7.876|rc=1
+wikipedia_ko_top_mini_2026-07|zimcheck -A --threads=1|zimru|7.691|rc=1
+wikipedia_ko_top_mini_2026-07|zimcheck -A --threads=1|upstream|19.566|rc=1
+wikipedia_ko_top_mini_2026-07|zimcheck -A --threads=1|upstream|18.568|rc=1
+wikipedia_ko_top_mini_2026-07|zimcheck -A --threads=1|zimru|7.740|rc=1
+wikipedia_ko_top_mini_2026-07|zimcheck -C --threads=4|zimru|0.329|rc=0
+wikipedia_ko_top_mini_2026-07|zimcheck -C --threads=4|upstream|0.339|rc=0
+wikipedia_ko_top_mini_2026-07|zimcheck -C --threads=4|upstream|0.340|rc=0
+wikipedia_ko_top_mini_2026-07|zimcheck -C --threads=4|zimru|0.328|rc=0
+wikipedia_ko_top_mini_2026-07|zimcheck -C --threads=4|zimru|0.332|rc=0
+wikipedia_ko_top_mini_2026-07|zimcheck -C --threads=4|upstream|0.338|rc=0
+wikipedia_ko_top_mini_2026-07|zimcheck -C --threads=4|upstream|0.337|rc=0
+wikipedia_ko_top_mini_2026-07|zimcheck -C --threads=4|zimru|0.328|rc=0
+wikipedia_ko_top_mini_2026-07|zimcheck -I --threads=4|zimru|1.043|rc=0
+wikipedia_ko_top_mini_2026-07|zimcheck -I --threads=4|upstream|1.082|rc=0
+wikipedia_ko_top_mini_2026-07|zimcheck -I --threads=4|upstream|1.146|rc=0
+wikipedia_ko_top_mini_2026-07|zimcheck -I --threads=4|zimru|0.996|rc=0
+wikipedia_ko_top_mini_2026-07|zimcheck -I --threads=4|zimru|0.969|rc=0
+wikipedia_ko_top_mini_2026-07|zimcheck -I --threads=4|upstream|1.083|rc=0
+wikipedia_ko_top_mini_2026-07|zimcheck -I --threads=4|upstream|1.099|rc=0
+wikipedia_ko_top_mini_2026-07|zimcheck -I --threads=4|zimru|1.056|rc=0
+wikipedia_ko_top_mini_2026-07|zimcheck -R --threads=4|zimru|0.851|rc=0
+wikipedia_ko_top_mini_2026-07|zimcheck -R --threads=4|upstream|4.057|rc=0
+wikipedia_ko_top_mini_2026-07|zimcheck -R --threads=4|upstream|4.010|rc=0
+wikipedia_ko_top_mini_2026-07|zimcheck -R --threads=4|zimru|0.761|rc=0
+wikipedia_ko_top_mini_2026-07|zimcheck -R --threads=4|zimru|0.837|rc=0
+wikipedia_ko_top_mini_2026-07|zimcheck -R --threads=4|upstream|3.910|rc=0
+wikipedia_ko_top_mini_2026-07|zimcheck -R --threads=4|upstream|3.873|rc=0
+wikipedia_ko_top_mini_2026-07|zimcheck -R --threads=4|zimru|0.713|rc=0
+wikipedia_ko_top_mini_2026-07|zimcheck -U --threads=4|zimru|1.231|rc=1
+wikipedia_ko_top_mini_2026-07|zimcheck -U --threads=4|upstream|7.088|rc=1
+wikipedia_ko_top_mini_2026-07|zimcheck -U --threads=4|upstream|6.840|rc=1
+wikipedia_ko_top_mini_2026-07|zimcheck -U --threads=4|zimru|1.451|rc=1
+wikipedia_ko_top_mini_2026-07|zimcheck -U --threads=4|zimru|1.430|rc=1
+wikipedia_ko_top_mini_2026-07|zimcheck -U --threads=4|upstream|6.811|rc=1
+wikipedia_ko_top_mini_2026-07|zimcheck -U --threads=4|upstream|6.786|rc=1
+wikipedia_ko_top_mini_2026-07|zimcheck -U --threads=4|zimru|1.355|rc=1
+wikipedia_ko_top_mini_2026-07|zimcheck -A --threads=4|zimru|2.933|rc=1
+wikipedia_ko_top_mini_2026-07|zimcheck -A --threads=4|upstream|8.731|rc=1
+wikipedia_ko_top_mini_2026-07|zimcheck -A --threads=4|upstream|8.964|rc=1
+wikipedia_ko_top_mini_2026-07|zimcheck -A --threads=4|zimru|2.807|rc=1
+wikipedia_ko_top_mini_2026-07|zimcheck -A --threads=4|zimru|2.983|rc=1
+wikipedia_ko_top_mini_2026-07|zimcheck -A --threads=4|upstream|8.218|rc=1
+wikipedia_ko_top_mini_2026-07|zimcheck -A --threads=4|upstream|8.442|rc=1
+wikipedia_ko_top_mini_2026-07|zimcheck -A --threads=4|zimru|2.764|rc=1
+wikipedia_ko_top_mini_2026-07|zimdump info|zimru|0.005|rc=0
+wikipedia_ko_top_mini_2026-07|zimdump info|upstream|0.021|rc=0
+wikipedia_ko_top_mini_2026-07|zimdump info|upstream|0.018|rc=0
+wikipedia_ko_top_mini_2026-07|zimdump info|zimru|0.005|rc=0
+wikipedia_ko_top_mini_2026-07|zimdump info|zimru|0.005|rc=0
+wikipedia_ko_top_mini_2026-07|zimdump info|upstream|0.018|rc=0
+wikipedia_ko_top_mini_2026-07|zimdump info|upstream|0.018|rc=0
+wikipedia_ko_top_mini_2026-07|zimdump info|zimru|0.005|rc=0
+wikipedia_ko_top_mini_2026-07|zimdump list|zimru|0.277|rc=0
+wikipedia_ko_top_mini_2026-07|zimdump list|upstream|0.292|rc=0
+wikipedia_ko_top_mini_2026-07|zimdump list|upstream|0.270|rc=0
+wikipedia_ko_top_mini_2026-07|zimdump list|zimru|0.303|rc=0
+wikipedia_ko_top_mini_2026-07|zimdump list|zimru|0.276|rc=0
+wikipedia_ko_top_mini_2026-07|zimdump list|upstream|0.264|rc=0
+wikipedia_ko_top_mini_2026-07|zimdump list|upstream|0.279|rc=0
+wikipedia_ko_top_mini_2026-07|zimdump list|zimru|0.282|rc=0
+wikipedia_ko_top_mini_2026-07|zimdump list --details|zimru|1.275|rc=0
+wikipedia_ko_top_mini_2026-07|zimdump list --details|upstream|8.793|rc=0
+wikipedia_ko_top_mini_2026-07|zimdump list --details|upstream|8.859|rc=0
+wikipedia_ko_top_mini_2026-07|zimdump list --details|zimru|1.286|rc=0
+wikipedia_ko_top_mini_2026-07|zimdump list --details|zimru|1.234|rc=0
+wikipedia_ko_top_mini_2026-07|zimdump list --details|upstream|9.093|rc=0
+wikipedia_ko_top_mini_2026-07|zimdump list --details|upstream|8.924|rc=0
+wikipedia_ko_top_mini_2026-07|zimdump list --details|zimru|1.235|rc=0
+wikipedia_ko_top_mini_2026-07|zimdump dump|zimru|0.422|rc=2
+wikipedia_ko_top_mini_2026-07|zimdump dump|upstream|0.163|rc=255
+wikipedia_ko_top_mini_2026-07|zimdump dump|upstream|0.164|rc=255
+wikipedia_ko_top_mini_2026-07|zimdump dump|zimru|0.410|rc=2
+wikipedia_ko_top_mini_2026-07|zimdump dump|zimru|0.409|rc=2
+wikipedia_ko_top_mini_2026-07|zimdump dump|upstream|0.162|rc=255
+wikipedia_ko_top_mini_2026-07|zimdump dump|upstream|0.161|rc=255
+wikipedia_ko_top_mini_2026-07|zimdump dump|zimru|0.406|rc=2
+wikipedia_ko_top_mini_2026-07|zimbench -n 1000|zimru|5.032|rc=0
+wikipedia_ko_top_mini_2026-07|zimbench -n 1000|upstream|0.031|rc=0
+wikipedia_ko_top_mini_2026-07|zimbench -n 1000|upstream|0.028|rc=0
+wikipedia_ko_top_mini_2026-07|zimbench -n 1000|zimru|5.157|rc=0
+wikipedia_ko_top_mini_2026-07|zimbench -n 1000|zimru|5.200|rc=0
+wikipedia_ko_top_mini_2026-07|zimbench -n 1000|upstream|0.022|rc=0
+wikipedia_ko_top_mini_2026-07|zimbench -n 1000|upstream|0.022|rc=0
+wikipedia_ko_top_mini_2026-07|zimbench -n 1000|zimru|5.438|rc=0
+wikipedia_zh_chemistry_maxi_2026-09|zimcheck -C --threads=1|zimru|0.239|rc=0
+wikipedia_zh_chemistry_maxi_2026-09|zimcheck -C --threads=1|upstream|0.251|rc=0
+wikipedia_zh_chemistry_maxi_2026-09|zimcheck -C --threads=1|upstream|0.249|rc=0
+wikipedia_zh_chemistry_maxi_2026-09|zimcheck -C --threads=1|zimru|0.238|rc=0
+wikipedia_zh_chemistry_maxi_2026-09|zimcheck -C --threads=1|zimru|0.241|rc=0
+wikipedia_zh_chemistry_maxi_2026-09|zimcheck -C --threads=1|upstream|0.248|rc=0
+wikipedia_zh_chemistry_maxi_2026-09|zimcheck -C --threads=1|upstream|0.254|rc=0
+wikipedia_zh_chemistry_maxi_2026-09|zimcheck -C --threads=1|zimru|0.238|rc=0
+wikipedia_zh_chemistry_maxi_2026-09|zimcheck -I --threads=1|zimru|0.769|rc=0
+wikipedia_zh_chemistry_maxi_2026-09|zimcheck -I --threads=1|upstream|0.327|rc=0
+wikipedia_zh_chemistry_maxi_2026-09|zimcheck -I --threads=1|upstream|0.328|rc=0
+wikipedia_zh_chemistry_maxi_2026-09|zimcheck -I --threads=1|zimru|0.755|rc=0
+wikipedia_zh_chemistry_maxi_2026-09|zimcheck -I --threads=1|zimru|0.765|rc=0
+wikipedia_zh_chemistry_maxi_2026-09|zimcheck -I --threads=1|upstream|0.329|rc=0
+wikipedia_zh_chemistry_maxi_2026-09|zimcheck -I --threads=1|upstream|0.330|rc=0
+wikipedia_zh_chemistry_maxi_2026-09|zimcheck -I --threads=1|zimru|0.822|rc=0
+wikipedia_zh_chemistry_maxi_2026-09|zimcheck -R --threads=1|zimru|1.130|rc=0
+wikipedia_zh_chemistry_maxi_2026-09|zimcheck -R --threads=1|upstream|2.053|rc=0
+wikipedia_zh_chemistry_maxi_2026-09|zimcheck -R --threads=1|upstream|2.118|rc=0
+wikipedia_zh_chemistry_maxi_2026-09|zimcheck -R --threads=1|zimru|1.134|rc=0
+wikipedia_zh_chemistry_maxi_2026-09|zimcheck -R --threads=1|zimru|1.131|rc=0
+wikipedia_zh_chemistry_maxi_2026-09|zimcheck -R --threads=1|upstream|2.040|rc=0
+wikipedia_zh_chemistry_maxi_2026-09|zimcheck -R --threads=1|upstream|2.056|rc=0
+wikipedia_zh_chemistry_maxi_2026-09|zimcheck -R --threads=1|zimru|1.149|rc=0
+wikipedia_zh_chemistry_maxi_2026-09|zimcheck -U --threads=1|zimru|1.617|rc=1
+wikipedia_zh_chemistry_maxi_2026-09|zimcheck -U --threads=1|upstream|2.109|rc=1
+wikipedia_zh_chemistry_maxi_2026-09|zimcheck -U --threads=1|upstream|2.297|rc=1
+wikipedia_zh_chemistry_maxi_2026-09|zimcheck -U --threads=1|zimru|1.960|rc=1
+wikipedia_zh_chemistry_maxi_2026-09|zimcheck -U --threads=1|zimru|1.335|rc=1
+wikipedia_zh_chemistry_maxi_2026-09|zimcheck -U --threads=1|upstream|2.053|rc=1
+wikipedia_zh_chemistry_maxi_2026-09|zimcheck -U --threads=1|upstream|2.112|rc=1
+wikipedia_zh_chemistry_maxi_2026-09|zimcheck -U --threads=1|zimru|1.309|rc=1
+wikipedia_zh_chemistry_maxi_2026-09|zimcheck -A --threads=1|zimru|3.066|rc=1
+wikipedia_zh_chemistry_maxi_2026-09|zimcheck -A --threads=1|upstream|3.867|rc=1
+wikipedia_zh_chemistry_maxi_2026-09|zimcheck -A --threads=1|upstream|4.064|rc=1
+wikipedia_zh_chemistry_maxi_2026-09|zimcheck -A --threads=1|zimru|2.667|rc=1
+wikipedia_zh_chemistry_maxi_2026-09|zimcheck -A --threads=1|zimru|2.683|rc=1
+wikipedia_zh_chemistry_maxi_2026-09|zimcheck -A --threads=1|upstream|4.388|rc=1
+wikipedia_zh_chemistry_maxi_2026-09|zimcheck -A --threads=1|upstream|4.795|rc=1
+wikipedia_zh_chemistry_maxi_2026-09|zimcheck -A --threads=1|zimru|2.593|rc=1
+wikipedia_zh_chemistry_maxi_2026-09|zimcheck -C --threads=4|zimru|0.239|rc=0
+wikipedia_zh_chemistry_maxi_2026-09|zimcheck -C --threads=4|upstream|0.249|rc=0
+wikipedia_zh_chemistry_maxi_2026-09|zimcheck -C --threads=4|upstream|0.252|rc=0
+wikipedia_zh_chemistry_maxi_2026-09|zimcheck -C --threads=4|zimru|0.239|rc=0
+wikipedia_zh_chemistry_maxi_2026-09|zimcheck -C --threads=4|zimru|0.254|rc=0
+wikipedia_zh_chemistry_maxi_2026-09|zimcheck -C --threads=4|upstream|0.262|rc=0
+wikipedia_zh_chemistry_maxi_2026-09|zimcheck -C --threads=4|upstream|0.251|rc=0
+wikipedia_zh_chemistry_maxi_2026-09|zimcheck -C --threads=4|zimru|0.240|rc=0
+wikipedia_zh_chemistry_maxi_2026-09|zimcheck -I --threads=4|zimru|0.464|rc=0
+wikipedia_zh_chemistry_maxi_2026-09|zimcheck -I --threads=4|upstream|0.329|rc=0
+wikipedia_zh_chemistry_maxi_2026-09|zimcheck -I --threads=4|upstream|0.330|rc=0
+wikipedia_zh_chemistry_maxi_2026-09|zimcheck -I --threads=4|zimru|0.483|rc=0
+wikipedia_zh_chemistry_maxi_2026-09|zimcheck -I --threads=4|zimru|0.452|rc=0
+wikipedia_zh_chemistry_maxi_2026-09|zimcheck -I --threads=4|upstream|0.335|rc=0
+wikipedia_zh_chemistry_maxi_2026-09|zimcheck -I --threads=4|upstream|0.334|rc=0
+wikipedia_zh_chemistry_maxi_2026-09|zimcheck -I --threads=4|zimru|0.466|rc=0
+wikipedia_zh_chemistry_maxi_2026-09|zimcheck -R --threads=4|zimru|0.355|rc=0
+wikipedia_zh_chemistry_maxi_2026-09|zimcheck -R --threads=4|upstream|2.036|rc=0
+wikipedia_zh_chemistry_maxi_2026-09|zimcheck -R --threads=4|upstream|1.908|rc=0
+wikipedia_zh_chemistry_maxi_2026-09|zimcheck -R --threads=4|zimru|0.320|rc=0
+wikipedia_zh_chemistry_maxi_2026-09|zimcheck -R --threads=4|zimru|0.352|rc=0
+wikipedia_zh_chemistry_maxi_2026-09|zimcheck -R --threads=4|upstream|1.942|rc=0
+wikipedia_zh_chemistry_maxi_2026-09|zimcheck -R --threads=4|upstream|1.835|rc=0
+wikipedia_zh_chemistry_maxi_2026-09|zimcheck -R --threads=4|zimru|0.356|rc=0
+wikipedia_zh_chemistry_maxi_2026-09|zimcheck -U --threads=4|zimru|0.443|rc=1
+wikipedia_zh_chemistry_maxi_2026-09|zimcheck -U --threads=4|upstream|1.499|rc=1
+wikipedia_zh_chemistry_maxi_2026-09|zimcheck -U --threads=4|upstream|1.625|rc=1
+wikipedia_zh_chemistry_maxi_2026-09|zimcheck -U --threads=4|zimru|0.419|rc=1
+wikipedia_zh_chemistry_maxi_2026-09|zimcheck -U --threads=4|zimru|0.373|rc=1
+wikipedia_zh_chemistry_maxi_2026-09|zimcheck -U --threads=4|upstream|1.416|rc=1
+wikipedia_zh_chemistry_maxi_2026-09|zimcheck -U --threads=4|upstream|1.475|rc=1
+wikipedia_zh_chemistry_maxi_2026-09|zimcheck -U --threads=4|zimru|0.366|rc=1
+wikipedia_zh_chemistry_maxi_2026-09|zimcheck -A --threads=4|zimru|1.146|rc=1
+wikipedia_zh_chemistry_maxi_2026-09|zimcheck -A --threads=4|upstream|2.495|rc=1
+wikipedia_zh_chemistry_maxi_2026-09|zimcheck -A --threads=4|upstream|2.527|rc=1
+wikipedia_zh_chemistry_maxi_2026-09|zimcheck -A --threads=4|zimru|1.067|rc=1
+wikipedia_zh_chemistry_maxi_2026-09|zimcheck -A --threads=4|zimru|1.216|rc=1
+wikipedia_zh_chemistry_maxi_2026-09|zimcheck -A --threads=4|upstream|2.538|rc=1
+wikipedia_zh_chemistry_maxi_2026-09|zimcheck -A --threads=4|upstream|2.681|rc=1
+wikipedia_zh_chemistry_maxi_2026-09|zimcheck -A --threads=4|zimru|1.020|rc=1
+wikipedia_zh_chemistry_maxi_2026-09|zimdump info|zimru|0.006|rc=0
+wikipedia_zh_chemistry_maxi_2026-09|zimdump info|upstream|0.019|rc=0
+wikipedia_zh_chemistry_maxi_2026-09|zimdump info|upstream|0.019|rc=0
+wikipedia_zh_chemistry_maxi_2026-09|zimdump info|zimru|0.005|rc=0
+wikipedia_zh_chemistry_maxi_2026-09|zimdump info|zimru|0.005|rc=0
+wikipedia_zh_chemistry_maxi_2026-09|zimdump info|upstream|0.019|rc=0
+wikipedia_zh_chemistry_maxi_2026-09|zimdump info|upstream|0.018|rc=0
+wikipedia_zh_chemistry_maxi_2026-09|zimdump info|zimru|0.005|rc=0
+wikipedia_zh_chemistry_maxi_2026-09|zimdump list|zimru|0.036|rc=0
+wikipedia_zh_chemistry_maxi_2026-09|zimdump list|upstream|0.046|rc=0
+wikipedia_zh_chemistry_maxi_2026-09|zimdump list|upstream|0.048|rc=0
+wikipedia_zh_chemistry_maxi_2026-09|zimdump list|zimru|0.036|rc=0
+wikipedia_zh_chemistry_maxi_2026-09|zimdump list|zimru|0.036|rc=0
+wikipedia_zh_chemistry_maxi_2026-09|zimdump list|upstream|0.047|rc=0
+wikipedia_zh_chemistry_maxi_2026-09|zimdump list|upstream|0.047|rc=0
+wikipedia_zh_chemistry_maxi_2026-09|zimdump list|zimru|0.035|rc=0
+wikipedia_zh_chemistry_maxi_2026-09|zimdump list --details|zimru|0.138|rc=0
+wikipedia_zh_chemistry_maxi_2026-09|zimdump list --details|upstream|1.061|rc=0
+wikipedia_zh_chemistry_maxi_2026-09|zimdump list --details|upstream|0.624|rc=0
+wikipedia_zh_chemistry_maxi_2026-09|zimdump list --details|zimru|0.144|rc=0
+wikipedia_zh_chemistry_maxi_2026-09|zimdump list --details|zimru|0.159|rc=0
+wikipedia_zh_chemistry_maxi_2026-09|zimdump list --details|upstream|0.647|rc=0
+wikipedia_zh_chemistry_maxi_2026-09|zimdump list --details|upstream|1.111|rc=0
+wikipedia_zh_chemistry_maxi_2026-09|zimdump list --details|zimru|0.150|rc=0
+wikipedia_zh_chemistry_maxi_2026-09|zimdump dump|zimru|0.645|rc=0
+wikipedia_zh_chemistry_maxi_2026-09|zimdump dump|upstream|0.068|rc=255
+wikipedia_zh_chemistry_maxi_2026-09|zimdump dump|upstream|0.063|rc=255
+wikipedia_zh_chemistry_maxi_2026-09|zimdump dump|zimru|0.708|rc=0
+wikipedia_zh_chemistry_maxi_2026-09|zimdump dump|zimru|0.602|rc=0
+wikipedia_zh_chemistry_maxi_2026-09|zimdump dump|upstream|0.102|rc=255
+wikipedia_zh_chemistry_maxi_2026-09|zimdump dump|upstream|0.088|rc=255
+wikipedia_zh_chemistry_maxi_2026-09|zimdump dump|zimru|0.699|rc=0
+wikipedia_zh_chemistry_maxi_2026-09|zimbench -n 1000|zimru|1.147|rc=0
+wikipedia_zh_chemistry_maxi_2026-09|zimbench -n 1000|upstream|0.030|rc=0
+wikipedia_zh_chemistry_maxi_2026-09|zimbench -n 1000|upstream|0.025|rc=0
+wikipedia_zh_chemistry_maxi_2026-09|zimbench -n 1000|zimru|1.179|rc=0
+wikipedia_zh_chemistry_maxi_2026-09|zimbench -n 1000|zimru|1.148|rc=0
+wikipedia_zh_chemistry_maxi_2026-09|zimbench -n 1000|upstream|0.024|rc=0
+wikipedia_zh_chemistry_maxi_2026-09|zimbench -n 1000|upstream|0.038|rc=0
+wikipedia_zh_chemistry_maxi_2026-09|zimbench -n 1000|zimru|1.171|rc=0
